@@ -1,0 +1,6 @@
+{
+  "name": "Kanso Goods",
+  "description": "Minimalist e-commerce storefront for architectural electronics, apparel, and home objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
